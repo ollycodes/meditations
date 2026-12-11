@@ -66,15 +66,6 @@ I came to JavaScript from Python. The React tutorial felt as polished as the Dja
 
 This repository shows it: it started on Next.js 14.2.13 in September 2024, has had 42 Dependabot pull requests merged since, and moved two major versions to Next.js 16, which removed the `next lint` command the project's lint script relied on. That taught me not to pick up a package just because it makes my current problem easier, and to count the cost of keeping it up to date.
 
-### Smaller lessons from finishing it
-
-Coming back to the project to finish it as v1.0 turned up a few bugs worth remembering:
-
-- One missing file in the service worker's `cache.addAll` list silently disabled offline support.
-- An unstable value in a React effect's dependency array restarted the timer worker every second.
-- Session history was saved to `localStorage` under the key `"[object Object]"` because the object was passed instead of its name.
-- Android Chrome doesn't allow `new Notification()` from a page; notifications have to go through the service worker.
-
 ## Running locally
 
 ```bash
